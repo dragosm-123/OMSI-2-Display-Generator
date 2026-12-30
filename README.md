@@ -8,7 +8,7 @@ Get `Display Generator.exe` from the [latest release](../../releases/latest).
 
 ## User manual
 
-[Read the user manual (PDF)](manual.pdf)
+[Read the user manual (PDF)](https://disp-gen-user-manual.edgeone.dev/)
 
 ## Credits
 
